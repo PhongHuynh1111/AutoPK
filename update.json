@@ -1,8 +1,8 @@
 {
-  "version": "1.0.27.0",
+  "version": "1.0.28.0",
   "download_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "sha256": "93de4ec209868daea04063947e16c77d02bf4f1a3d80b59b505d3ab57c820a8a",
-  "changelog": "GKAuto v1.0.27.0:\n- Fix triet de loi \"File tai ve khong khop ma SHA256\" khi tu cap nhat qua GitHub do cache 5 phut cua Fastly CDN: giai quyet Commit SHA dong bo tuc thoi giua update.json va GKAuto.zip + tu dong doi chieu Google Drive fallback khi lech hash.\n- Giu day du cai tien v1.0.26.0: Mua thuoc gon trong Hau Can (go Hinh 2, chong mat chu), va gop Danh nguoi + Danh bang hoi + Tuyen chien nguyen goc AutoFree vao tab Co Ban (khong override).",
+  "sha256": "1e4faaaf87ad890a6a44d91973beb3a1b711103b15486af6b318a6f70ba792ab",
+  "changelog": "GKAuto v1.0.28.0:\n- Fix triet de loi \"File tai ve khong khop ma SHA256\" khi cap nhat qua GitHub: ho tro ca commit hash SHA-1 (40 ky tu) va SHA-256 (64 ky tu) cua GitHub API de tai dung bo update.json + GKAuto.zip dong bo tuc thoi (khong le thuoc cache 5 phut Fastly CDN) va tu dong doi chieu Google Drive fallback khi lech hash.\n- Giu day du cai tien v1.0.26.0: Mua thuoc gon trong Hau Can (go Hinh 2, chong mat chu), va gop Danh nguoi + Danh bang hoi + Tuyen chien nguyen goc AutoFree vao tab Co Ban (khong override).",
   "licenses_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "release_date": "01/01/2027 12:18"
+  "release_date": "01/01/2027 12:21"
 }
