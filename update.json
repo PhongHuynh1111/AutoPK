@@ -1,8 +1,8 @@
 {
-  "version": "1.0.24.0",
+  "version": "1.0.25.0",
   "download_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "sha256": "ed748e5318aa3bc5f665487e9fde6894f755f6dcf287cdcb173b81450c961a5f",
-  "changelog": "GKAuto v1.0.24.0 - Chi tiết cập nhật:\n• Hệ thống Tự động Cập nhật & Đồng bộ Key qua GitHub (kèm dự phòng Google Drive):\n  - Chuyển nguồn cập nhật chính (update.json, GKAuto.zip) & đồng bộ Key Bang Hội (licenses.json) sang GitHub repository https://github.com/PhongHuynh1111/AutoPK (tự chống cache CDN, hỗ trợ GitHub Releases và fallback Google Drive tự động).\n  - Nâng cấp QuanLy_Key_Update.exe & script build hỗ trợ đẩy trực tiếp 3 file lên GitHub bằng 1 click qua Personal Access Token (PAT) lưu riêng ở phía Admin.\n• Bảo toàn toàn bộ tính năng v1.0.23.0:\n  - Dời \"Không đánh người chạy, nhảy\" lên trên \"Không đánh cùng bang\"; đánh Tuyên chiến bang hội ngoài map thường (bao gồm cùng màu 1v1/2v2/3v3) và loại bỏ cùng màu hoàn toàn khi vào Tống Kim.",
+  "sha256": "960a6227f4437faba61d452a202831f349b4bef956d4488a578a17f2ea96a5ba",
+  "changelog": "GKAuto v1.0.25.0 - Chi tiết cập nhật:\n• Trả về nguyên gốc từ AutoFree.exe (gỡ can thiệp Host/IL) cho 3 cụm tính năng:\n  - Tab TK (Hình 1): Tự báo danh Tống Kim, Ac chính tự chạy ra ngoài, Ra bằng trinh sát, Xem điểm (trên đầu ac), Ăn LAG khi tốc độ đánh <= (M_0x060006A8 / 064F / AutoMode TK nguyên bản).\n  - Tab Chuyển thuốc (Hình 2): Tự chuyển từ rương bang hội, bấm phím + -, số lượng còn <=, Chuyển chính xác theo tên (M_0x06000367 / 0832 nguyên bản AutoFree.exe).\n  - Phần Mua thuốc (Hình 3): Gỡ bỏ bảng tùy biến \"Mua máu TK & Túi hành trang\", khôi phục nguyên bản tab \"Mua thuốc\" (cùng \"Tự mở túi thuốc\", \"Nâng cao\", Mua 1/2/3/TĐP/Quân Nhu) của AutoFree.exe trong Tab Hậu Cần.",
   "licenses_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "release_date": "01/01/2027 11:20"
+  "release_date": "01/01/2027 11:38"
 }
