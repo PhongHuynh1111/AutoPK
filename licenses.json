@@ -1,0 +1,33 @@
+{
+  "require_license": true,
+  "updated_utc": "2027-01-01T04:20:55Z",
+  "revoked_ids": [],
+  "licenses": [
+    {
+      "id": "GK_owner",
+      "mode": "Owner",
+      "target_name": "HWID-2476-A67F-08BE",
+      "server_web": "*",
+      "days": 365,
+      "created_utc": "2027-01-01T04:20:55Z",
+      "expires_utc": "2028-01-01T04:20:55Z",
+      "active": true,
+      "note": "LIC rieng may chu (RSA-2048 Multi-HWID 365 ngay)",
+      "signature": "JdS-Td4GdmULHIQMfTCm7Mdz8x2gF_XitYWLpmcLscLAWEzLzWaoM6YVydLEbL-bKVNd_IdGa_O48j--msZaEli1YHH6-edfCqKuFtsEUAoAJ48syDmEe2K1dq85nDZS0mus_KX8Ml8WW2K0LMYjZrUIUik1SKMkrpTA-BwHkYdi2sEmDFcr7uKRD1TWekhTNuu3ycB5EvI6OPT60vhBuLb5qm-Fk4gf4XLSH_N6SA3bhmx1FM0c738oyNJ_5ZPNAUJdBJICY48IpH5NXwyDG-3eGE_5fB5qfjzHvOK_9inssLydNZ5EH0SFG4sVbWBgZbxwl5yXcOPlvncp21LYdQ",
+      "offline_key": "GKA2-R0tfb3duZXJ8T3duZXJ8SFdJRC0yNDc2LUE2N0YtMDhCRXwqfDIwMjgtMDEtMDFUMDQ6MjA6NTVafDE.JdS-Td4GdmULHIQMfTCm7Mdz8x2gF_XitYWLpmcLscLAWEzLzWaoM6YVydLEbL-bKVNd_IdGa_O48j--msZaEli1YHH6-edfCqKuFtsEUAoAJ48syDmEe2K1dq85nDZS0mus_KX8Ml8WW2K0LMYjZrUIUik1SKMkrpTA-BwHkYdi2sEmDFcr7uKRD1TWekhTNuu3ycB5EvI6OPT60vhBuLb5qm-Fk4gf4XLSH_N6SA3bhmx1FM0c738oyNJ_5ZPNAUJdBJICY48IpH5NXwyDG-3eGE_5fB5qfjzHvOK_9inssLydNZ5EH0SFG4sVbWBgZbxwl5yXcOPlvncp21LYdQ"
+    },
+    {
+      "id": "GK_So",
+      "mode": "HDD",
+      "target_name": "HWID-5831-261A-CC5F",
+      "server_web": "*",
+      "days": 30,
+      "created_utc": "2026-12-30T16:20:19Z",
+      "expires_utc": "2027-01-29T16:20:19Z",
+      "active": true,
+      "note": "",
+      "signature": "z7Eflsu_MKH2BMIhUx8GbXpmm5XVzVl-TXJluwPGDiPrIMt_bAzUPUfq3PWiNneB_ZOZM5n7aFcSh0r-HLaoj5y5qeJN_CZrKBALxNUtMbAzctB5qMT89GhDCdmAFm-4-66zhJEUETphwSn03iKHSzi5R_NSZkgVlKDS65A3WKsBZ_A7GkLaLjFIoboyu1sikuetN4OQZASR448xfSEeoOgkHDYZtx-NhKSsSGeEks3LcuW_mc5KudWbIeLwtwPMeY61Sari5qyPXJIyyxMxYu8FHlOKTknBbHYnHQI0qnEnlIQFMMhm2TVhgT4bhvUP6po-1oIkirzXgP2kOdG92A",
+      "offline_key": "GKA2-R0tfU298SEREfEhXSUQtNTgzMS0yNjFBLUNDNUZ8KnwyMDI3LTAxLTI5VDE2OjIwOjE5Wnwx.z7Eflsu_MKH2BMIhUx8GbXpmm5XVzVl-TXJluwPGDiPrIMt_bAzUPUfq3PWiNneB_ZOZM5n7aFcSh0r-HLaoj5y5qeJN_CZrKBALxNUtMbAzctB5qMT89GhDCdmAFm-4-66zhJEUETphwSn03iKHSzi5R_NSZkgVlKDS65A3WKsBZ_A7GkLaLjFIoboyu1sikuetN4OQZASR448xfSEeoOgkHDYZtx-NhKSsSGeEks3LcuW_mc5KudWbIeLwtwPMeY61Sari5qyPXJIyyxMxYu8FHlOKTknBbHYnHQI0qnEnlIQFMMhm2TVhgT4bhvUP6po-1oIkirzXgP2kOdG92A"
+    }
+  ]
+}
