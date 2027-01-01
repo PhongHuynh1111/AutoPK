@@ -1,8 +1,8 @@
 {
   "version": "1.0.29.0",
   "download_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "sha256": "282f332f8b2aff4355c81d3a2cb5cde4310c16bd50b8a9693b6d39d94bf92727",
+  "sha256": "f364bb3923227b77a3117be281f665202e86ca796983ffcb96626f88942c3419",
   "changelog": "GKAuto v1.0.29.0:\n- Tab Co Ban: Giu nguyen 4 khung Bua chu | Mon phai | Quan ham | He; go bo bang Tuyen chien/FormMoRong thua, thay the logic PK nguoi & bang hoi ben trong ve nguyen goc AutoFree.exe (khong override).\n- Tab Hau Can: Chuyen cum Nang cao + Tu mo tui thuoc + Ap dung all vao trong tab Chuyen thuoc va xoa bo hoan toan tab Mua thuoc (giu an 4 muc Hoa son/Mua thon/Tam tat/Nga my).\n- Cap nhat tu dong: Bo sung Git Smart HTTP (info/refs) + Commit SHA 40/64 ky tu + Google Drive fallback, chong lech SHA256 do Fastly CDN.",
   "licenses_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "release_date": "01/01/2027 12:30"
+  "release_date": "01/01/2027 12:34"
 }
