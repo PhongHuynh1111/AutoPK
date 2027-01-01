@@ -1,8 +1,8 @@
 {
   "version": "1.0.26.0",
   "download_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "sha256": "bcfda217ec50749d32c8c08744a7cf2e03a6a4a502b874880c4f9558176400c8",
+  "sha256": "716e61ae16e1a070ca775a18a178820fc31274e6b127b4367c0a46d2824b156f",
   "changelog": "GKAuto v1.0.26.0:\n- Tab Hau Can -> Mua thuoc: Chinh lai bo cuc gon gang chong mat chu mep phai, go bo hoan toan 4 muc Nang cao (Hoa son, Mua thon, Tam tat mua all ac, Mua mau Nga my).\n- Tab Co Ban (Danh nguoi): Go bo hoan toan override muc tieu/uu tien (0x07EF/0x07F0, Circle/CombatEnhancer override), tra ve 100% nguyen goc AutoFree.exe.\n- Gop toan bo chuc nang Danh nguoi & Danh bang hoi goc cua AutoFree (Luon danh bang hoi, Khong danh bang hoi, Tuyen chien, Khong danh cung bang, Danh den chet, Chay nhay, Loai chien, Khong danh ac) vao tab Co Ban.",
   "licenses_url": "https://github.com/PhongHuynh1111/AutoPK|https://drive.google.com/drive/folders/1Jpk3rtkNcoLSnqTSKxdUwkYy6IMyzQ3p?usp=sharing",
-  "release_date": "01/01/2027 12:08"
+  "release_date": "01/01/2027 12:14"
 }
