@@ -1,6 +1,6 @@
 {
   "require_license": true,
-  "updated_utc": "2027-01-02T03:10:20Z",
+  "updated_utc": "2027-01-02T03:22:00Z",
   "revoked_ids": [],
   "licenses": [
     {
@@ -9,12 +9,12 @@
       "target_name": "HWID-2476-A67F-08BE",
       "server_web": "*",
       "days": 365,
-      "created_utc": "2027-01-02T03:10:20Z",
-      "expires_utc": "2028-01-02T03:10:20Z",
+      "created_utc": "2027-01-02T03:22:00Z",
+      "expires_utc": "2028-01-02T03:22:00Z",
       "active": true,
       "note": "LIC rieng may chu (RSA-2048 Multi-HWID 365 ngay)",
-      "signature": "bu8qqETMWu6lq_QSY7OPmGx8yW24D7XZZd4F8lLe8dgn1sTYAgNjvCpWUqEQHTzbGBTmPIbLypR24DYvuFPtiDUtmLBvLzZVjNy0zyyYUA-VQDUgnxJFhnXuVkYSE5ma_zoxLULJbNwVOS-X3-hQ1FkPxVniOQkVD_au_0zklODEqzu4jkw6YY8zzIaCU1mQsoeiJ_4wMBvesMjdmCB4CN0ECtxJGHk3lZdQ6-0lC76IJQWTYAWKT1CJKYb-N9yxDdCr942RG95tQZ5KBpGABdpYHDe3kYVs7C7Shg0A22Ag-Uogmuf8n78PoKd6l7H2yDl4uUtGltszfan9KnchlA",
-      "offline_key": "GKA2-R0tfb3duZXJ8T3duZXJ8SFdJRC0yNDc2LUE2N0YtMDhCRXwqfDIwMjgtMDEtMDJUMDM6MTA6MjBafDE.bu8qqETMWu6lq_QSY7OPmGx8yW24D7XZZd4F8lLe8dgn1sTYAgNjvCpWUqEQHTzbGBTmPIbLypR24DYvuFPtiDUtmLBvLzZVjNy0zyyYUA-VQDUgnxJFhnXuVkYSE5ma_zoxLULJbNwVOS-X3-hQ1FkPxVniOQkVD_au_0zklODEqzu4jkw6YY8zzIaCU1mQsoeiJ_4wMBvesMjdmCB4CN0ECtxJGHk3lZdQ6-0lC76IJQWTYAWKT1CJKYb-N9yxDdCr942RG95tQZ5KBpGABdpYHDe3kYVs7C7Shg0A22Ag-Uogmuf8n78PoKd6l7H2yDl4uUtGltszfan9KnchlA"
+      "signature": "bPfEUxYCB8XQ1n9MDKwaa0tTO852sMnxONuJxNfP-4DZexFIf2R9Lqxw869eIOLatjLIuRboY2nSbFOd_66StBBOZqo-5Uu3XZBtSQaorNM_WTigOnvl_Zq5DYQBlfOWZfbrb34Tf4PsSInnNtfwjYTxWiZTFxXJVnc8HBxtl-XMs0yN13JLrzoeQHm6OxdIt7ci_H0d4lfYcXaTJ9H-xIC_duMXEUn2YJNVzJ0R21_Lv36cdUmXIxVX9vOU309dIp_qpj8MFFVqvLE0-bxpr5seICz6QyBdAnkS4qA6dXmRSmCGS9ogxuMRStCbrsgsBnFFEM-gTZb5J-cfYBrx_A",
+      "offline_key": "GKA2-R0tfb3duZXJ8T3duZXJ8SFdJRC0yNDc2LUE2N0YtMDhCRXwqfDIwMjgtMDEtMDJUMDM6MjI6MDBafDE.bPfEUxYCB8XQ1n9MDKwaa0tTO852sMnxONuJxNfP-4DZexFIf2R9Lqxw869eIOLatjLIuRboY2nSbFOd_66StBBOZqo-5Uu3XZBtSQaorNM_WTigOnvl_Zq5DYQBlfOWZfbrb34Tf4PsSInnNtfwjYTxWiZTFxXJVnc8HBxtl-XMs0yN13JLrzoeQHm6OxdIt7ci_H0d4lfYcXaTJ9H-xIC_duMXEUn2YJNVzJ0R21_Lv36cdUmXIxVX9vOU309dIp_qpj8MFFVqvLE0-bxpr5seICz6QyBdAnkS4qA6dXmRSmCGS9ogxuMRStCbrsgsBnFFEM-gTZb5J-cfYBrx_A"
     },
     {
       "id": "GK_So",
